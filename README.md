@@ -31,6 +31,17 @@ with the pour. There is no text, no watermark, no human, and no second
 animal anywhere in the frame. The whole image is a single held breath
 over a cup of coffee.
 
+## Why this moment
+
+The comedy is in the gap between effort and result. The glasses have
+slipped halfway down the nose, the sweat bead and the poking tongue say
+this pour is taking everything the barista has -- and then the heart in
+the crema is already perfect, crisp and centred, as if it were easy.
+That contrast is the charm: a very serious professional, visibly
+straining, quietly nailing it. Nothing else in the frame competes for
+attention, so the eye goes glasses, sweat, stream of milk, heart --
+the whole story in one glance.
+
 ## The file
 
 The artwork ships in this repository as `entry.png`. The name follows
@@ -77,7 +88,9 @@ the exact measured file, not about whether some decoder can open it:
   8-bit precision, three colour components, and exactly 1024x1024
   pixels.
 - A start-of-scan segment must be followed by real picture data, so a
-  header-only stub cannot pass as a picture.
+  header-only stub cannot pass as a picture, and at least one
+  quantization table and one Huffman table must be defined before the
+  scan, as a decodable baseline picture requires.
 
 Only after every check passes does the program copy the bytes,
 unchanged, to the output location. It then reads the copy back and

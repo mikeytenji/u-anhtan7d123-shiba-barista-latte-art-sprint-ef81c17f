@@ -63,6 +63,8 @@ EOI = 0xD9  # end of image
 SOS = 0xDA  # start of scan; entropy-coded data follows the header
 TEM = 0x01  # temporary marker, carries no payload
 SOF_BASELINE = 0xC0  # baseline DCT frame, the only frame accepted
+DQT = 0xDB  # quantization table definition
+DHT = 0xC4  # Huffman table definition
 
 # Every start-of-frame flavour.  The numeric neighbourhood also holds
 # Huffman tables (0xC4), a reserved code (0xC8) and arithmetic-coding
@@ -154,7 +156,9 @@ def check_bookends(data):
     if data[-2] != PREFIX or data[-1] != EOI:
         raise GateFailure(
             "missing end-of-image marker FF D9 at the tail; the file "
-            "looks truncated or padded with trailing bytes"
+            "is " + str(len(data)) + " bytes and ends with "
+            + hex_byte(data[-2]) + " " + hex_byte(data[-1])
+            + " instead, so it looks truncated or padded"
         )
 
 
@@ -212,7 +216,10 @@ def segment_span(data, marker_pos, limit):
     if end > len(data):
         raise GateFailure(
             "segment at byte " + str(marker_pos) + " declares length "
-            + str(length) + " and runs past the end of the file"
+            + str(length) + ", ending at byte " + str(end)
+            + ", which is " + str(end - len(data))
+            + " bytes past the end of the " + str(len(data))
+            + " byte file"
         )
     return marker_pos + 4, end
 
@@ -236,8 +243,10 @@ def read_frame(data, marker, payload_start, segment_end):
         )
     if segment_end - payload_start < 6:
         raise GateFailure(
-            "frame header is too short to hold precision, height, "
-            "width and the component count"
+            "frame header payload is "
+            + str(segment_end - payload_start)
+            + " bytes, too short for the 6 bytes precision, height, "
+            "width and the component count need"
         )
     precision = data[payload_start]
     height = read_u16(data, payload_start + 1)
@@ -275,12 +284,17 @@ def walk_segments(data):
 
     The walk stops at the start-of-scan header, because everything
     after it is entropy-coded picture data where 0xFF bytes are data,
-    not structure.  What remains to prove at that point is simply that
-    picture data actually exists between the scan header and the final
-    end-of-image marker: a file of headers alone is not a picture.
+    not structure.  What remains to prove at that point is that the
+    tables a baseline scan decodes with -- at least one quantization
+    table and one Huffman table -- were defined before the scan, and
+    that picture data actually exists between the scan header and the
+    final end-of-image marker: a file of headers alone is not a
+    picture, and scan data with no tables to decode it is not either.
     """
     limit = len(data) - 2  # the closing EOI is a bookend, not a segment
     frame = None
+    quantization_tables = 0
+    huffman_tables = 0
     pos = 2  # first byte after the opening SOI
     while pos < limit:
         marker, marker_pos = next_marker(data, pos, limit)
@@ -290,6 +304,10 @@ def walk_segments(data):
             pos = marker_pos + 2
             continue
         payload_start, seg_end = segment_span(data, marker_pos, limit)
+        if marker == DQT:
+            quantization_tables += 1
+        if marker == DHT:
+            huffman_tables += 1
         if marker in FRAME_MARKERS:
             if frame is not None:
                 raise GateFailure(
@@ -308,6 +326,15 @@ def walk_segments(data):
                 raise GateFailure(
                     "scan header present but no picture data follows "
                     "it before the end-of-image marker"
+                )
+            if quantization_tables == 0 or huffman_tables == 0:
+                raise GateFailure(
+                    "scan arrived after "
+                    + str(quantization_tables)
+                    + " quantization table(s) and "
+                    + str(huffman_tables)
+                    + " Huffman table(s); a baseline scan needs at "
+                    "least one of each defined before it"
                 )
             scan = ScanFacts(
                 header_end=seg_end,
@@ -383,8 +410,9 @@ def publish(data, dst):
         written = handle.read()
     if written != data:
         raise GateFailure(
-            "output bytes differ from the artwork after writing; "
-            "refusing to call that a publish"
+            "output is " + str(len(written)) + " bytes but the "
+            "artwork is " + str(len(data)) + " bytes and the two "
+            "differ after writing; refusing to call that a publish"
         )
 
 
