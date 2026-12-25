@@ -2,13 +2,14 @@
 
 The artwork shipped beside this program (entry.png, holding JPEG bytes)
 shows one clear moment: a Shiba Inu barista behind a wooden cafe counter,
-denim apron over a cream shirt and a small brown cap, pouring a thin stream
-of steamed milk from a stainless pitcher into a large ceramic cup. The
-rosetta latte art on the crema is readable from a slight high angle, the
-dog stares at the cup with total concentration, and the tip of its tongue
-sticks out of the corner of its mouth - the gentle joke of the piece. Warm
-pendant light, steam, and a blurred cafe background keep the frame cozy
-without competing with the single pour.
+denim apron over a cream shirt and a brown cap, pouring a thin stream of
+steamed milk from a stainless pitcher into a large ceramic cup. A crisp
+white heart latte art on the crema is readable from a slight high angle.
+The dog squints down at the cup through tiny round glasses slipped down
+its nose, one bead of sweat on its forehead and the tip of its tongue
+poking out in total concentration - the gentle joke of the piece. Warm
+window light and a blurred cafe background keep the frame cozy without
+competing with the single pour.
 
 This program does no drawing and no network work. Its whole job is to
 prove the shipped artwork really is a complete 1024x1024 JPEG under the

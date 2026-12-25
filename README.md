@@ -5,16 +5,16 @@
 [![make.fun reward](https://make.fun/badge/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f/mikeytenji/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f/reward.svg)](https://make.fun/bounty/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f)
 
 One warm moment in a coffee shop: a Shiba Inu barista stands behind a
-wooden counter in a denim apron, cream shirt, and small brown cap, pouring
-a thin, steady stream of steamed milk from a stainless pitcher into a large
-ceramic cup. The cup sits in the foreground at a slight high angle, so the
-rosetta latte art blooming on the golden crema is clearly readable, steam
-curling up beside the pour. The dog's whole attention is on the cup -
-brows lowered, ears up, the tip of its tongue poking out of the corner of
-its mouth in concentration. That tiny tongue is the joke: a very serious
-professional, working very hard at a very delicate job. Pendant lamps,
-shelves of cups, an espresso machine, and golden window light blur into the
-background so nothing competes with the single pour.
+wooden counter in a denim apron, cream shirt, and brown cap, pouring a
+thin, steady stream of steamed milk from a stainless pitcher into a large
+ceramic cup in the foreground. A crisp white heart blooms on the golden
+crema, clearly readable at a slight high angle. The dog's whole attention
+is on the cup - brows furrowed, eyes squinting down through tiny round
+glasses that have slipped down its nose, one bead of sweat on its forehead,
+the tip of its tongue poking out in concentration. That is the joke: a
+very serious professional, working very hard at a very delicate job.
+Golden window light, hanging plants, shelves of cups, and an espresso
+machine blur into the background so nothing competes with the single pour.
 
 The breed reads at a glance - upright triangular ears, pointed muzzle,
 red-orange coat with cream markings, curled tail - and the outfit reads
@@ -23,8 +23,8 @@ and no second animal; one dog, one cup, one pour.
 
 ## Running it
 
-The entry image ships in this repo as `entry.png` (JPEG bytes, 1024x1024,
-under 1 MiB). The program publishes it:
+The entry image ships in this repo as `entry.png` (baseline JPEG bytes,
+1024x1024, 219194 bytes, under the 1048576 byte gate). The program publishes it:
 
     python3 main.py
 
