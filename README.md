@@ -9,38 +9,36 @@
 One dog, one cup, one very careful pour.
 
 A photoreal Shiba Inu works the counter of a warm cafe, dressed for the
-job: a brown cap, a cream shirt, and a denim apron. The breed reads at a
-glance -- upright triangular ears, a pointed muzzle, a red-orange coat
-with cream markings -- and so does the outfit, which is the first half
-of the joke. The second half is the face. Tiny round glasses have
-slipped down its nose, its brows are lowered, its eyes are narrowed in
-total focus on the cup, a single bead of sweat sits on its forehead,
-and the tip of its tongue pokes out the way it does when a delicate
-task demands everything you have.
+job: a small brown flat cap, a cream shirt, and a blue denim apron. The
+breed reads at a glance -- upright triangular ears, a pointed muzzle, a
+red-orange coat with cream markings -- and so does the concentration.
+Its eyes are lowered to the cup, its brows are set, and the tip of its
+tongue pokes out the way it does when a delicate task demands
+everything you have.
 
 One paw holds a stainless steel pitcher and pours a thin, steady
 stream of steamed milk into a large ceramic cup that fills the
-foreground. On the golden crema, a crisp white heart of latte art has
-already bloomed, big and clean enough to read instantly from the slight
-high angle of the shot. That heart is the point of the picture: proof
-that all that concentration is working.
+foreground. On the golden crema, a crisp white rosetta leaf of latte
+art has already bloomed, clean enough to read instantly from the slight
+high angle of the shot, and a wisp of steam rises beside the stream.
+That rosetta is the point of the picture: proof that all that
+concentration is working.
 
-Behind the barista, the cafe dissolves into warm bokeh -- soft window
-light, blurred shelves and equipment, nothing sharp enough to compete
-with the pour. There is no text, no watermark, no human, and no second
-animal anywhere in the frame. The whole image is a single held breath
-over a cup of coffee.
+Around the pour, the cafe stays warm and soft: hanging lamps, shelves,
+an espresso machine and a blurred menu board behind the barista, and on
+the wooden counter a bowl of coffee beans, a striped cloth, and the
+edge of a croissant. Nothing sharp competes with the pour, and there
+is no second animal anywhere in the frame. The whole image is a single
+held breath over a cup of coffee.
 
 ## Why this moment
 
-The comedy is in the gap between effort and result. The glasses have
-slipped halfway down the nose, the sweat bead and the poking tongue say
-this pour is taking everything the barista has -- and then the heart in
-the crema is already perfect, crisp and centred, as if it were easy.
-That contrast is the charm: a very serious professional, visibly
-straining, quietly nailing it. Nothing else in the frame competes for
-attention, so the eye goes glasses, sweat, stream of milk, heart --
-the whole story in one glance.
+The charm is in the gap between effort and result. The lowered eyes
+and the poking tongue say this pour is taking everything the barista
+has -- and then the rosetta in the crema is already perfect, crisp and
+centred, as if it were easy. That contrast is the joke: a very serious
+professional, visibly concentrating, quietly nailing it. The eye goes
+cap, face, stream of milk, rosetta -- the whole story in one glance.
 
 ## The file
 
@@ -49,7 +47,8 @@ the entry convention; the bytes inside are JPEG. Measured exactly:
 
 - Format: baseline JPEG (SOF0), three colour components, 8-bit samples
 - Dimensions: 1024x1024 pixels
-- Size: 219194 bytes, under the 1048576 byte gate
+- Size: 255399 bytes, under the 1048576 byte gate
+- SHA-256: d14a3608efe0380d220f5963242060e8b77ca0abbfefdfde35babac2b060792f
 
 ## Running it
 

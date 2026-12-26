@@ -4,12 +4,11 @@ What this program is for
 ------------------------
 The repository ships one finished picture, ``entry.png``.  Despite the
 file name, the bytes inside are a baseline JPEG: a photoreal Shiba Inu
-barista in a brown cap, cream shirt and denim apron, tiny round glasses
-slipped down its nose, one bead of concentration sweat on its forehead
-and the tip of its tongue poking out, pouring a thin stream of milk from
-a stainless pitcher into a large ceramic cup in the foreground.  A crisp
-white heart sits in the crema, the cafe behind melts into warm bokeh,
-and there is no text anywhere in the frame.
+barista in a small brown flat cap, cream shirt and blue denim apron, the
+tip of its tongue poking out in concentration, pouring a thin stream of
+milk from a stainless pitcher into a large ceramic cup in the
+foreground.  A white rosetta leaf sits in the golden crema, steam rises
+from the cup, and the warm cafe behind melts into soft bokeh.
 
 The job here is deliberately small and strict.  Nothing is drawn, no
 network is touched, and no image library is imported.  The program
